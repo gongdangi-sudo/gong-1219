@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>12.19 공단기 겨울 설명회 · 초시생 사전이벤트</title>
+<meta name="description" content="FM 12.19 공단기 라디오 — 현장 소감 남기고 럭키드로우에 응모하세요.">
+<meta property="og:title" content="12.19 공단기 겨울 설명회 · 초시생 사전이벤트">
+<meta property="og:description" content="30초 작성하고 현장 사연 선정 & 럭키드로우 자동 응모!">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --blue:#025AF6; --blue-d:#0047C7; --blue-50:#EEF4FF; --blue-100:#DCE8FF;
+  --ink:#000; --ink-2:#2B2F36; --mute:#6B7280; --line:#E5E8EE; --bg:#F5F6F8; --white:#fff;
+  --r-lg:28px; --r-md:18px; --r-sm:12px;
+  --shadow:0 10px 40px -12px rgba(2,40,120,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--white);line-height:1.5;letter-spacing:-.02em;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.logo{display:block;height:26px;width:auto;color:var(--ink)}
+.logo.on-dark{color:#fff}
+
+/* ---------- header ---------- */
+header.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.86);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
+header.top.scrolled{border-bottom-color:var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.pill-btn{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 18px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;font-size:15px;transition:transform .15s,background .15s}
+.pill-btn:hover{background:var(--blue)}
+.pill-btn:active{transform:scale(.97)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:var(--blue);color:#fff;padding:72px 0 88px}
+.hero .dmark{position:absolute;right:-6vw;bottom:-14vw;width:56vw;max-width:620px;opacity:.12;color:#fff}
+.hero .dmark path{fill:#fff}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 14px;border-radius:999px;background:rgba(255,255,255,.16);font-size:14px;font-weight:700}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:#fff;animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.25}}
+.hero h1{margin-top:22px;font-size:clamp(38px,8.4vw,76px);line-height:1.12;font-weight:800;letter-spacing:-.045em}
+.hero h1 .soft{display:block;font-size:.5em;opacity:.7;margin-bottom:10px;letter-spacing:-.03em}
+.hero p.lead{margin-top:20px;font-size:clamp(17px,2.4vw,21px);max-width:560px;opacity:.92;font-weight:500}
+.hero .cta-row{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:60px;padding:0 30px;border-radius:999px;background:#fff;color:var(--blue);font-size:18px;font-weight:800;box-shadow:0 10px 30px -10px rgba(0,0,0,.35);transition:transform .15s}
+.cta:hover{transform:translateY(-2px)}
+.cta svg{width:20px;height:20px}
+.hero .meta{font-size:14px;opacity:.8;font-weight:500}
+.benefits{margin-top:56px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:820px}
+.benefit{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);border-radius:var(--r-md);padding:20px}
+.benefit b{display:block;font-size:13px;opacity:.75;font-weight:700;letter-spacing:.02em}
+.benefit span{display:block;margin-top:6px;font-size:17px;font-weight:700;line-height:1.35}
+
+/* ---------- sections ---------- */
+section.block{padding:96px 0;scroll-margin-top:40px}
+.sec-head{margin-bottom:36px}
+.sec-head .kicker{color:var(--blue);font-weight:800;font-size:15px}
+.sec-head h2{margin-top:10px;font-size:clamp(28px,4.6vw,42px);line-height:1.22;font-weight:800;letter-spacing:-.04em}
+.sec-head p{margin-top:12px;color:var(--mute);font-size:17px}
+
+/* ---------- survey ---------- */
+#survey{background:var(--bg)}
+.survey-card{position:relative;background:#fff;border-radius:var(--r-lg);box-shadow:var(--shadow);max-width:720px;margin:0 auto;overflow:hidden}
+.progress{height:6px;background:var(--blue-50)}
+.progress i{display:block;height:100%;width:0;background:var(--blue);border-radius:0 6px 6px 0;transition:width .45s cubic-bezier(.2,.8,.2,1)}
+.s-body{padding:40px 40px 32px;min-height:420px;display:flex;flex-direction:column}
+.s-count{font-size:14px;font-weight:700;color:var(--blue)}
+.s-count em{font-style:normal;color:var(--mute);font-weight:600}
+.step{display:none;flex:1;flex-direction:column}
+.step.active{display:flex;animation:in .45s cubic-bezier(.2,.8,.2,1)}
+.step.back{animation-name:inBack}
+@keyframes in{from{opacity:0;transform:translateX(28px)}to{opacity:1;transform:none}}
+@keyframes inBack{from{opacity:0;transform:translateX(-28px)}to{opacity:1;transform:none}}
+.q{margin-top:10px;font-size:clamp(22px,3.6vw,28px);font-weight:800;line-height:1.32;letter-spacing:-.035em}
+.q .req{color:var(--blue)}
+.q-help{margin-top:8px;color:var(--mute);font-size:15px}
+.field{margin-top:28px}
+.inp{width:100%;height:60px;border:2px solid var(--line);border-radius:var(--r-sm);padding:0 18px;font:inherit;font-size:18px;font-weight:600;color:var(--ink);background:#fff;outline:none;transition:border-color .15s,box-shadow .15s}
+.inp::placeholder{color:#B2B8C2;font-weight:500}
+.inp:focus{border-color:var(--blue);box-shadow:0 0 0 4px var(--blue-100)}
+textarea.inp{height:140px;padding:16px 18px;resize:vertical;line-height:1.55}
+.opts{margin-top:24px;display:grid;gap:10px}
+.opts.grid2{grid-template-columns:1fr 1fr}
+.opt{position:relative;display:flex;align-items:center;gap:12px;min-height:58px;padding:14px 18px;border:2px solid var(--line);border-radius:var(--r-sm);font-size:17px;font-weight:600;cursor:pointer;transition:border-color .15s,background .15s,transform .1s;user-select:none}
+.opt:hover{border-color:#C9D3E3}
+.opt:active{transform:scale(.99)}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt .box{flex:none;width:24px;height:24px;border-radius:50%;border:2px solid #C9CFD8;display:grid;place-items:center;transition:all .15s}
+.opt.multi .box{border-radius:7px}
+.opt .box svg{width:14px;height:14px;opacity:0;color:#fff}
+.opt:has(input:checked){border-color:var(--blue);background:var(--blue-50);color:var(--blue-d)}
+.opt:has(input:checked) .box{background:var(--blue);border-color:var(--blue)}
+.opt:has(input:checked) .box svg{opacity:1}
+.opt:has(input:focus-visible){box-shadow:0 0 0 4px var(--blue-100)}
+.agree{margin-top:22px;background:var(--bg);border-radius:var(--r-sm);padding:18px;font-size:14px;color:var(--ink-2);line-height:1.7}
+.agree dt{font-weight:700;display:inline}
+.agree dd{display:inline;margin-right:4px}
+.agree dd::after{content:"";display:block}
+.err{margin-top:12px;min-height:22px;font-size:14px;font-weight:600;color:#D81A1A}
+.s-nav{display:flex;gap:10px;margin-top:auto;padding-top:24px}
+.btn{height:58px;border-radius:var(--r-sm);font-size:17px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:background .15s,transform .1s,opacity .15s}
+.btn:active{transform:scale(.98)}
+.btn.prev{width:96px;background:var(--bg);color:var(--ink-2)}
+.btn.prev[hidden]{display:none}
+.btn.next{flex:1;background:var(--blue);color:#fff}
+.btn.next:hover{background:var(--blue-d)}
+.btn.next[disabled]{opacity:.5;cursor:wait}
+.kbd-hint{margin-top:12px;text-align:center;font-size:13px;color:#A0A7B2}
+.kbd-hint kbd{font:inherit;font-weight:700;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 6px;background:#fff}
+
+/* two-col + tabs + samhaengsi */
+.row2{display:grid;grid-template-columns:1.3fr 1fr;gap:10px}
+.row2 label{display:block;font-size:14px;font-weight:700;color:var(--ink-2);margin-bottom:8px}
+.tabs{margin-top:24px;display:inline-flex;padding:4px;background:var(--bg);border-radius:999px;gap:2px}
+.tabs button{height:40px;padding:0 18px;border-radius:999px;font-size:15px;font-weight:700;color:var(--mute);transition:all .15s}
+.tabs button.on{background:#fff;color:var(--blue);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.tabs + .field{margin-top:14px}
+.sam{display:grid;gap:10px}
+.sam div{display:flex;align-items:center;gap:10px}
+.sam b{flex:none;width:60px;height:60px;border-radius:var(--r-sm);background:var(--blue);color:#fff;display:grid;place-items:center;font-size:26px;font-weight:800}
+.counter{margin-top:8px;text-align:right;font-size:13px;color:#A0A7B2;font-weight:600}
+/* ticket */
+.ticket{position:relative;margin:28px auto 0;max-width:360px;border-radius:20px;background:var(--blue);color:#fff;text-align:left;overflow:hidden;box-shadow:0 18px 40px -16px rgba(2,90,246,.6)}
+.ticket .t-top{padding:22px 24px 20px}
+.ticket .t-label{font-size:12px;font-weight:800;letter-spacing:.12em;opacity:.75}
+.ticket .t-nick{margin-top:8px;font-size:28px;font-weight:800;letter-spacing:-.04em;line-height:1.2;word-break:break-all}
+.ticket .t-ev{margin-top:4px;font-size:14px;opacity:.85;font-weight:600}
+.ticket .t-bot{position:relative;padding:16px 24px 18px;background:#0047C7;font-size:14px;font-weight:700;line-height:1.5}
+.ticket .t-bot::before{content:"";position:absolute;left:16px;right:16px;top:0;border-top:2px dashed rgba(255,255,255,.35)}
+.ticket::before,.ticket::after{content:"";z-index:2;position:absolute;top:calc(100% - 64px);width:22px;height:22px;border-radius:50%;background:#fff;transform:translateY(-50%)}
+.ticket::before{left:-11px}.ticket::after{right:-11px}
+.ticket .t-d{position:absolute;right:-18px;top:-10px;width:120px;opacity:.14}
+.ticket .t-d path{fill:#fff}
+/* done */
+.done{display:none;padding:56px 40px 44px;text-align:center}
+.done.show{display:block;animation:in .5s}
+.done .check{width:84px;height:84px;margin:0 auto;border-radius:50%;background:var(--blue);display:grid;place-items:center;color:#fff;animation:pop .5s cubic-bezier(.2,1.6,.4,1)}
+@keyframes pop{from{transform:scale(.3);opacity:0}}
+.done .check svg{width:40px;height:40px}
+.done h3{margin-top:24px;font-size:30px;font-weight:800;letter-spacing:-.04em}
+.done p{margin-top:10px;color:var(--mute);font-size:17px}
+.done .cta{margin-top:28px;background:var(--ink);color:#fff;box-shadow:none}
+
+/* ---------- explore cards ---------- */
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{position:relative;display:flex;flex-direction:column;min-height:260px;padding:30px;border-radius:var(--r-lg);background:var(--bg);overflow:hidden;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card .no{font-size:14px;font-weight:800;color:var(--blue)}
+.card h3{margin-top:10px;font-size:26px;font-weight:800;letter-spacing:-.04em;line-height:1.25}
+.card p{margin-top:10px;color:var(--ink-2);font-size:16px;max-width:340px}
+.card .go{margin-top:auto;padding-top:24px;display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:15px}
+.card .go i{width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;transition:background .2s,transform .2s}
+.card:hover .go i{background:var(--blue);transform:translateX(4px)}
+.card .go svg{width:16px;height:16px}
+.card .art{position:absolute;right:24px;top:24px;width:64px;height:64px;border-radius:18px;display:grid;place-items:center;background:#fff;color:var(--blue)}
+.card .art svg{width:32px;height:32px}
+.card.feature{background:var(--ink);color:#fff}
+.card.feature p{color:rgba(255,255,255,.72)}
+.card.feature .go i{background:var(--blue)}
+.card.feature .art{background:rgba(255,255,255,.1);color:#fff}
+.card.blue{background:var(--blue);color:#fff}
+.card.blue .no{color:rgba(255,255,255,.75)}
+.card.blue p{color:rgba(255,255,255,.85)}
+.card.blue .go i{background:#fff;color:var(--blue)}
+.card.blue .art{background:rgba(255,255,255,.16);color:#fff}
+
+/* ---------- roadmap ---------- */
+#roadmap{background:var(--ink);color:#fff}
+#roadmap .sec-head p{color:rgba(255,255,255,.6)}
+#roadmap .sec-head .kicker{color:#6EA1FF}
+.road{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;counter-reset:s}
+.road li{list-style:none;position:relative;padding:24px 20px 26px;border-radius:var(--r-md);background:#16181C;border:1px solid #23262C}
+.road li::before{counter-increment:s;content:"STEP " counter(s);display:block;font-size:12px;font-weight:800;color:#6EA1FF;letter-spacing:.04em}
+.road li b{display:block;margin-top:12px;font-size:19px;font-weight:800;letter-spacing:-.03em}
+.road li span{display:block;margin-top:8px;font-size:14.5px;color:rgba(255,255,255,.62);line-height:1.55}
+.road li:last-child{background:var(--blue);border-color:var(--blue)}
+.road li:last-child::before{color:rgba(255,255,255,.8)}
+.road li:last-child span{color:rgba(255,255,255,.85)}
+
+/* ---------- faq ---------- */
+.faq{max-width:760px;margin:0 auto}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 4px;font-size:19px;font-weight:700;cursor:pointer}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"Q";color:var(--blue);font-weight:800;margin-right:4px}
+.faq summary span{flex:1}
+.faq summary i{flex:none;width:28px;height:28px;border-radius:50%;background:var(--bg);display:grid;place-items:center;transition:transform .25s}
+.faq summary i svg{width:14px;height:14px}
+.faq details[open] summary i{transform:rotate(180deg);background:var(--blue);color:#fff}
+.faq .a{padding:0 4px 26px 26px;color:var(--ink-2);font-size:16.5px;line-height:1.7}
+.faq .a a{color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- bottom CTA + footer ---------- */
+.bottom-cta{background:var(--blue);color:#fff;text-align:center;padding:80px 0}
+.bottom-cta h2{font-size:clamp(28px,4.6vw,42px);font-weight:800;letter-spacing:-.04em;line-height:1.25}
+.bottom-cta .cta{margin-top:30px}
+footer{background:var(--ink);color:rgba(255,255,255,.55);padding:40px 0 calc(40px + env(safe-area-inset-bottom));font-size:13px}
+footer .logo{height:22px;margin-bottom:14px}
+
+/* floating CTA (mobile) */
+.float-cta{position:fixed;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;display:none;height:58px;border-radius:999px;background:var(--blue);color:#fff;font-size:17px;font-weight:800;align-items:center;justify-content:center;gap:8px;box-shadow:0 12px 30px -8px rgba(2,90,246,.55);transform:translateY(120%);transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.float-cta.show{transform:none}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:860px){
+  .road{grid-template-columns:1fr 1fr}
+  .road li:last-child{grid-column:1/-1}
+}
+@media (max-width:640px){
+  .wrap{padding:0 18px}
+  header .pill-btn{display:none}
+  .hero{padding:52px 0 64px}
+  .benefits{grid-template-columns:1fr;margin-top:40px}
+  .benefit{display:flex;align-items:center;gap:14px;padding:16px 18px}
+  .benefit span{margin-top:0;font-size:16px}
+  .benefit b{flex:none;width:72px}
+  .cta{width:100%}
+  section.block{padding:72px 0}
+  .s-body{padding:30px 22px 24px;min-height:460px}
+  .opts.grid2{grid-template-columns:1fr}
+  .row2{grid-template-columns:1fr 1fr}
+  .kbd-hint{display:none}
+  .cards{grid-template-columns:1fr}
+  .card{min-height:220px;padding:26px}
+  .card h3{font-size:23px}
+  .road{grid-template-columns:1fr}
+  .faq summary{font-size:17px}
+  .float-cta{display:flex}
+  .done{padding:44px 22px 36px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a href="#" aria-label="공단기 학원 홈"><svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="440 1250 1954 334" role="img" aria-label="공단기 학원"><path fill-rule="evenodd" fill="#025AF6" d="M 721.058594 1305.253906 C 725.621094 1309.988281 729.777344 1315.074219 733.632812 1320.40625 C 752.285156 1346.320312 762.472656 1379.03125 762.441406 1415.773438 C 762.355469 1506.03125 700.800781 1573.878906 603.058594 1573.773438 L 570.140625 1573.773438 L 570.140625 1573.804688 L 477.980469 1573.71875 C 475.011719 1573.71875 472.609375 1571.246094 472.609375 1568.203125 L 472.785156 1414.007812 L 472.785156 1391.855469 C 472.785156 1384.347656 478.671875 1378.289062 485.945312 1378.289062 L 564.972656 1378.429688 L 564.972656 1488.261719 L 594.523438 1488.261719 C 607.140625 1488.066406 612.195312 1487.367188 620.519531 1485.433594 C 619.675781 1485.609375 618.824219 1485.78125 617.96875 1485.945312 C 647.203125 1480.34375 668.519531 1453.164062 668.550781 1416.542969 C 668.582031 1370.542969 641.109375 1344.703125 594.632812 1344.703125 L 481.710938 1344.597656 C 472.847656 1344.597656 464.835938 1339.160156 461.292969 1330.746094 L 461.292969 1330.820312 L 459.011719 1322.503906 L 443.808594 1266.996094 L 442.894531 1263.652344 C 442.289062 1261.394531 443.941406 1259.117188 446.207031 1259.117188 L 447.710938 1259.117188 L 488.902344 1259.148438 L 603.351562 1259.273438 C 653.15625 1259.328125 693.46875 1276.519531 721.058594 1305.253906 "/><path fill-rule="nonzero" fill="currentColor" d="M 1442.335938 1486.71875 C 1524.269531 1446.960938 1560.355469 1395.382812 1567.507812 1323.027344 L 1459.421875 1323.027344 L 1459.421875 1287.207031 L 1612.835938 1287.207031 C 1612.660156 1386.066406 1579.015625 1468.273438 1465.695312 1523.253906 Z M 1708.019531 1581.125 L 1663.042969 1581.125 L 1663.042969 1255.171875 L 1708.019531 1255.171875 Z M 1708.019531 1581.125 "/><path fill-rule="nonzero" fill="currentColor" d="M 1187.457031 1573.402344 L 1187.457031 1463.796875 L 1231.734375 1463.796875 L 1231.734375 1536.863281 L 1404.671875 1536.863281 L 1404.671875 1573.402344 Z M 1153.636719 1435.140625 L 1153.636719 1279.328125 L 1296.941406 1279.328125 L 1296.941406 1315.863281 L 1198.265625 1315.863281 L 1198.265625 1398.246094 C 1255.792969 1397.886719 1287.347656 1395.917969 1322.738281 1388.21875 L 1327.269531 1424.753906 C 1287.347656 1433.171875 1250.738281 1435.140625 1180.480469 1435.140625 Z M 1393.171875 1253.179688 L 1393.171875 1342.011719 L 1436.054688 1342.011719 L 1436.054688 1379.621094 L 1393.171875 1379.621094 L 1393.171875 1488.867188 L 1348.539062 1488.867188 L 1348.539062 1253.179688 Z M 1393.171875 1253.179688 "/><path fill-rule="nonzero" fill="currentColor" d="M 915.839844 1517.882812 C 915.667969 1535.433594 940.769531 1544.386719 984.527344 1544.386719 C 1028.289062 1544.386719 1053.5625 1535.433594 1053.5625 1517.882812 C 1053.5625 1499.792969 1028.289062 1490.121094 984.527344 1490.300781 C 940.769531 1490.121094 915.667969 1499.792969 915.839844 1517.882812 M 874.699219 1303.683594 L 874.699219 1267.867188 L 1096.101562 1267.867188 L 1096.101562 1294.371094 C 1096.273438 1320.339844 1096.273438 1348.277344 1087.039062 1381.769531 L 1043.457031 1377.472656 C 1050.601562 1347.921875 1051.472656 1325.894531 1051.816406 1303.683594 Z M 842.273438 1435.5 L 842.273438 1398.605469 L 950.359375 1398.605469 L 950.359375 1341.652344 L 994.289062 1341.652344 L 994.289062 1398.605469 L 1130.269531 1398.605469 L 1130.269531 1435.5 Z M 984.527344 1456.273438 C 1053.914062 1456.273438 1097.496094 1478.839844 1097.84375 1517.882812 C 1097.496094 1556.386719 1053.914062 1579.308594 984.527344 1579.128906 C 915.667969 1579.308594 871.386719 1556.386719 871.5625 1517.882812 C 871.386719 1478.839844 915.667969 1456.273438 984.527344 1456.273438 "/><path fill-rule="nonzero" fill="currentColor" d="M 2176.054688 1324.949219 C 2175.875 1340.59375 2191.34375 1349.304688 2214.453125 1349.128906 C 2236.144531 1349.304688 2251.789062 1340.59375 2252.144531 1324.949219 C 2251.789062 1308.949219 2236.144531 1300.058594 2214.453125 1300.058594 C 2191.34375 1300.058594 2175.875 1308.949219 2176.054688 1324.949219 M 2133.027344 1324.949219 C 2133.027344 1290.460938 2166.277344 1266.816406 2214.453125 1266.992188 C 2261.390625 1266.816406 2294.988281 1290.460938 2295.171875 1324.949219 C 2294.988281 1359.617188 2261.390625 1382.019531 2214.453125 1381.839844 C 2166.277344 1382.019531 2133.027344 1359.617188 2133.027344 1324.949219 M 2109.210938 1399.265625 C 2168.40625 1398.910156 2248.410156 1398.019531 2316.863281 1389.664062 L 2319.347656 1422.019531 C 2293.742188 1426.289062 2267.253906 1429.308594 2241.125 1431.265625 L 2241.125 1492.777344 L 2195.609375 1492.777344 L 2195.609375 1537.226562 L 2391.527344 1537.226562 L 2391.527344 1573.492188 L 2150.449219 1573.492188 L 2150.449219 1476.777344 L 2195.609375 1476.777344 L 2195.609375 1433.933594 C 2166.628906 1435 2139.074219 1435.175781 2114.539062 1435.175781 Z M 2384.417969 1255.96875 L 2384.417969 1500.246094 L 2338.902344 1500.246094 L 2338.902344 1474.644531 L 2277.035156 1474.644531 L 2277.035156 1443.710938 L 2338.902344 1443.710938 L 2338.902344 1255.96875 Z M 2384.417969 1255.96875 "/><path fill-rule="nonzero" fill="currentColor" d="M 2017.703125 1458.667969 L 2017.703125 1255.640625 L 2063.21875 1255.640625 L 2063.21875 1339.554688 L 2106.953125 1339.554688 L 2106.953125 1376.53125 L 2063.21875 1376.53125 L 2063.21875 1458.667969 Z M 1866.585938 1390.398438 C 1866.410156 1406.933594 1880.8125 1415.46875 1902.503906 1415.289062 C 1924.367188 1415.46875 1939.121094 1406.933594 1939.121094 1390.398438 C 1939.121094 1373.6875 1924.367188 1364.800781 1902.503906 1364.800781 C 1880.8125 1364.800781 1866.410156 1373.6875 1866.585938 1390.398438 M 1845.253906 1508.449219 L 1845.253906 1472.179688 L 2063.21875 1472.179688 L 2063.21875 1579.207031 L 2017.703125 1579.207031 L 2017.703125 1508.449219 Z M 1822.140625 1390.398438 C 1822.140625 1354.84375 1855.566406 1330.84375 1902.503906 1330.664062 C 1949.617188 1330.84375 1982.148438 1354.84375 1982.148438 1390.398438 C 1982.148438 1425.957031 1949.617188 1449.957031 1902.503906 1450.136719 C 1855.566406 1449.957031 1822.140625 1425.957031 1822.140625 1390.398438 M 1998.507812 1284.441406 L 1998.507812 1320.351562 L 1806.5 1320.351562 L 1806.5 1284.441406 L 1880.097656 1284.441406 L 1880.097656 1253.863281 L 1925.257812 1253.863281 L 1925.257812 1284.441406 Z M 1998.507812 1284.441406 "/></svg></a>
+    <a class="pill-btn" href="#survey">럭키드로우 응모</a>
+  </div>
+</header>
+
+<!-- ========== HERO ========== -->
+<section class="hero">
+  <svg class="dmark" viewBox="440 1250 335 334" aria-hidden="true"><path fill-rule="evenodd" fill="#025AF6" d="M 721.058594 1305.253906 C 725.621094 1309.988281 729.777344 1315.074219 733.632812 1320.40625 C 752.285156 1346.320312 762.472656 1379.03125 762.441406 1415.773438 C 762.355469 1506.03125 700.800781 1573.878906 603.058594 1573.773438 L 570.140625 1573.773438 L 570.140625 1573.804688 L 477.980469 1573.71875 C 475.011719 1573.71875 472.609375 1571.246094 472.609375 1568.203125 L 472.785156 1414.007812 L 472.785156 1391.855469 C 472.785156 1384.347656 478.671875 1378.289062 485.945312 1378.289062 L 564.972656 1378.429688 L 564.972656 1488.261719 L 594.523438 1488.261719 C 607.140625 1488.066406 612.195312 1487.367188 620.519531 1485.433594 C 619.675781 1485.609375 618.824219 1485.78125 617.96875 1485.945312 C 647.203125 1480.34375 668.519531 1453.164062 668.550781 1416.542969 C 668.582031 1370.542969 641.109375 1344.703125 594.632812 1344.703125 L 481.710938 1344.597656 C 472.847656 1344.597656 464.835938 1339.160156 461.292969 1330.746094 L 461.292969 1330.820312 L 459.011719 1322.503906 L 443.808594 1266.996094 L 442.894531 1263.652344 C 442.289062 1261.394531 443.941406 1259.117188 446.207031 1259.117188 L 447.710938 1259.117188 L 488.902344 1259.148438 L 603.351562 1259.273438 C 653.15625 1259.328125 693.46875 1276.519531 721.058594 1305.253906 "/></svg>
+  <div class="wrap" style="position:relative">
+    <span class="eyebrow"><i></i><span id="ev-badge"></span></span>
+    <h1><span class="soft">FM 12.19 공단기 라디오</span>초시생 여러분,<br>환영합니다!</h1>
+    <p class="lead" id="ev-lead"></p>
+    <div class="cta-row">
+      <a class="cta" href="#survey">30초 만에 응모하기
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <span class="meta" id="ev-period"></span>
+    </div>
+    <div class="benefits" id="ev-benefits"></div>
+  </div>
+</section>
+
+<!-- ========== SURVEY ========== -->
+<section class="block" id="survey">
+  <div class="wrap">
+    <div class="sec-head reveal" style="text-align:center">
+      <div class="kicker">현장 소감 &amp; 럭키드로우 응모</div>
+      <h2>딱 세 가지만 적으면<br>응모 끝!</h2>
+      <p>작성 즉시 현장 사연 선정과 3부 럭키드로우에 자동 응모돼요.</p>
+    </div>
+
+    <div class="survey-card reveal">
+      <div class="progress"><i id="bar"></i></div>
+      <form id="form" class="s-body" novalidate autocomplete="on">
+        <div class="s-count" id="count"></div>
+        <div id="steps"></div>
+        <div class="err" id="err" role="alert"></div>
+        <div class="s-nav">
+          <button type="button" class="btn prev" id="prev" hidden>이전</button>
+          <button type="submit" class="btn next" id="next">다음</button>
+        </div>
+        <div class="kbd-hint"><kbd>Enter</kbd> 키로 다음 질문</div>
+      </form>
+      <div class="done" id="done" aria-live="polite">
+        <div class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h3>응모 완료!</h3>
+        <p id="done-msg"></p>
+        <div class="ticket" id="ticket"></div>
+        <a class="cta" href="#explore">공단기 알아보기 ↓</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== EXPLORE ========== -->
+<section class="block" id="explore">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">기다리는 동안</div>
+      <h2>초시생이 꼭 알아야 할<br>공단기 이야기</h2>
+      <p>시험 구조부터 합격자의 공부법까지, 시작 전에 미리 살펴보세요.</p>
+    </div>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<!-- ========== ROADMAP ========== -->
+<section class="block" id="roadmap">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">초시생 로드맵</div>
+      <h2>공무원 준비,<br>이 순서로 시작하세요</h2>
+      <p>처음이라 막막하다면 단계별로 하나씩 따라오면 돼요.</p>
+    </div>
+    <ol class="road reveal">
+      <li><b>직렬 정하기</b><span>일반행정·교육행정·세무 등 나에게 맞는 직렬과 시험 과목을 확인해요.</span></li>
+      <li><b>시험 구조 이해</b><span>시험 일정, 과목, 출제 경향을 먼저 파악하면 계획이 선명해져요.</span></li>
+      <li><b>기본 이론</b><span>국어·영어·한국사 공통과목과 전공과목의 뼈대를 세워요.</span></li>
+      <li><b>기출 · 심화</b><span>기출 분석으로 실전 감각을 기르고 약점을 보완해요.</span></li>
+      <li><b>실전 모의고사</b><span>시간 관리까지 연습하며 합격 점수를 완성해요.</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section class="block" id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal" style="text-align:center">
+      <div class="kicker">자주 묻는 질문</div>
+      <h2>초시생이 가장 많이 묻는 것들</h2>
+    </div>
+    <div class="faq reveal" id="faq-list"></div>
+  </div>
+</section>
+
+<section class="bottom-cta">
+  <div class="wrap">
+    <h2>오늘 방송의 주인공은 바로 당신!<br>소감 남기고 럭키드로우 응모하세요</h2>
+    <a class="cta" href="#survey" id="bottom-cta">30초 만에 응모하기 →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <svg class="logo on-dark" xmlns="http://www.w3.org/2000/svg" viewBox="440 1250 1954 334" role="img" aria-label="공단기 학원"><path fill-rule="evenodd" fill="#025AF6" d="M 721.058594 1305.253906 C 725.621094 1309.988281 729.777344 1315.074219 733.632812 1320.40625 C 752.285156 1346.320312 762.472656 1379.03125 762.441406 1415.773438 C 762.355469 1506.03125 700.800781 1573.878906 603.058594 1573.773438 L 570.140625 1573.773438 L 570.140625 1573.804688 L 477.980469 1573.71875 C 475.011719 1573.71875 472.609375 1571.246094 472.609375 1568.203125 L 472.785156 1414.007812 L 472.785156 1391.855469 C 472.785156 1384.347656 478.671875 1378.289062 485.945312 1378.289062 L 564.972656 1378.429688 L 564.972656 1488.261719 L 594.523438 1488.261719 C 607.140625 1488.066406 612.195312 1487.367188 620.519531 1485.433594 C 619.675781 1485.609375 618.824219 1485.78125 617.96875 1485.945312 C 647.203125 1480.34375 668.519531 1453.164062 668.550781 1416.542969 C 668.582031 1370.542969 641.109375 1344.703125 594.632812 1344.703125 L 481.710938 1344.597656 C 472.847656 1344.597656 464.835938 1339.160156 461.292969 1330.746094 L 461.292969 1330.820312 L 459.011719 1322.503906 L 443.808594 1266.996094 L 442.894531 1263.652344 C 442.289062 1261.394531 443.941406 1259.117188 446.207031 1259.117188 L 447.710938 1259.117188 L 488.902344 1259.148438 L 603.351562 1259.273438 C 653.15625 1259.328125 693.46875 1276.519531 721.058594 1305.253906 "/><path fill-rule="nonzero" fill="currentColor" d="M 1442.335938 1486.71875 C 1524.269531 1446.960938 1560.355469 1395.382812 1567.507812 1323.027344 L 1459.421875 1323.027344 L 1459.421875 1287.207031 L 1612.835938 1287.207031 C 1612.660156 1386.066406 1579.015625 1468.273438 1465.695312 1523.253906 Z M 1708.019531 1581.125 L 1663.042969 1581.125 L 1663.042969 1255.171875 L 1708.019531 1255.171875 Z M 1708.019531 1581.125 "/><path fill-rule="nonzero" fill="currentColor" d="M 1187.457031 1573.402344 L 1187.457031 1463.796875 L 1231.734375 1463.796875 L 1231.734375 1536.863281 L 1404.671875 1536.863281 L 1404.671875 1573.402344 Z M 1153.636719 1435.140625 L 1153.636719 1279.328125 L 1296.941406 1279.328125 L 1296.941406 1315.863281 L 1198.265625 1315.863281 L 1198.265625 1398.246094 C 1255.792969 1397.886719 1287.347656 1395.917969 1322.738281 1388.21875 L 1327.269531 1424.753906 C 1287.347656 1433.171875 1250.738281 1435.140625 1180.480469 1435.140625 Z M 1393.171875 1253.179688 L 1393.171875 1342.011719 L 1436.054688 1342.011719 L 1436.054688 1379.621094 L 1393.171875 1379.621094 L 1393.171875 1488.867188 L 1348.539062 1488.867188 L 1348.539062 1253.179688 Z M 1393.171875 1253.179688 "/><path fill-rule="nonzero" fill="currentColor" d="M 915.839844 1517.882812 C 915.667969 1535.433594 940.769531 1544.386719 984.527344 1544.386719 C 1028.289062 1544.386719 1053.5625 1535.433594 1053.5625 1517.882812 C 1053.5625 1499.792969 1028.289062 1490.121094 984.527344 1490.300781 C 940.769531 1490.121094 915.667969 1499.792969 915.839844 1517.882812 M 874.699219 1303.683594 L 874.699219 1267.867188 L 1096.101562 1267.867188 L 1096.101562 1294.371094 C 1096.273438 1320.339844 1096.273438 1348.277344 1087.039062 1381.769531 L 1043.457031 1377.472656 C 1050.601562 1347.921875 1051.472656 1325.894531 1051.816406 1303.683594 Z M 842.273438 1435.5 L 842.273438 1398.605469 L 950.359375 1398.605469 L 950.359375 1341.652344 L 994.289062 1341.652344 L 994.289062 1398.605469 L 1130.269531 1398.605469 L 1130.269531 1435.5 Z M 984.527344 1456.273438 C 1053.914062 1456.273438 1097.496094 1478.839844 1097.84375 1517.882812 C 1097.496094 1556.386719 1053.914062 1579.308594 984.527344 1579.128906 C 915.667969 1579.308594 871.386719 1556.386719 871.5625 1517.882812 C 871.386719 1478.839844 915.667969 1456.273438 984.527344 1456.273438 "/><path fill-rule="nonzero" fill="currentColor" d="M 2176.054688 1324.949219 C 2175.875 1340.59375 2191.34375 1349.304688 2214.453125 1349.128906 C 2236.144531 1349.304688 2251.789062 1340.59375 2252.144531 1324.949219 C 2251.789062 1308.949219 2236.144531 1300.058594 2214.453125 1300.058594 C 2191.34375 1300.058594 2175.875 1308.949219 2176.054688 1324.949219 M 2133.027344 1324.949219 C 2133.027344 1290.460938 2166.277344 1266.816406 2214.453125 1266.992188 C 2261.390625 1266.816406 2294.988281 1290.460938 2295.171875 1324.949219 C 2294.988281 1359.617188 2261.390625 1382.019531 2214.453125 1381.839844 C 2166.277344 1382.019531 2133.027344 1359.617188 2133.027344 1324.949219 M 2109.210938 1399.265625 C 2168.40625 1398.910156 2248.410156 1398.019531 2316.863281 1389.664062 L 2319.347656 1422.019531 C 2293.742188 1426.289062 2267.253906 1429.308594 2241.125 1431.265625 L 2241.125 1492.777344 L 2195.609375 1492.777344 L 2195.609375 1537.226562 L 2391.527344 1537.226562 L 2391.527344 1573.492188 L 2150.449219 1573.492188 L 2150.449219 1476.777344 L 2195.609375 1476.777344 L 2195.609375 1433.933594 C 2166.628906 1435 2139.074219 1435.175781 2114.539062 1435.175781 Z M 2384.417969 1255.96875 L 2384.417969 1500.246094 L 2338.902344 1500.246094 L 2338.902344 1474.644531 L 2277.035156 1474.644531 L 2277.035156 1443.710938 L 2338.902344 1443.710938 L 2338.902344 1255.96875 Z M 2384.417969 1255.96875 "/><path fill-rule="nonzero" fill="currentColor" d="M 2017.703125 1458.667969 L 2017.703125 1255.640625 L 2063.21875 1255.640625 L 2063.21875 1339.554688 L 2106.953125 1339.554688 L 2106.953125 1376.53125 L 2063.21875 1376.53125 L 2063.21875 1458.667969 Z M 1866.585938 1390.398438 C 1866.410156 1406.933594 1880.8125 1415.46875 1902.503906 1415.289062 C 1924.367188 1415.46875 1939.121094 1406.933594 1939.121094 1390.398438 C 1939.121094 1373.6875 1924.367188 1364.800781 1902.503906 1364.800781 C 1880.8125 1364.800781 1866.410156 1373.6875 1866.585938 1390.398438 M 1845.253906 1508.449219 L 1845.253906 1472.179688 L 2063.21875 1472.179688 L 2063.21875 1579.207031 L 2017.703125 1579.207031 L 2017.703125 1508.449219 Z M 1822.140625 1390.398438 C 1822.140625 1354.84375 1855.566406 1330.84375 1902.503906 1330.664062 C 1949.617188 1330.84375 1982.148438 1354.84375 1982.148438 1390.398438 C 1982.148438 1425.957031 1949.617188 1449.957031 1902.503906 1450.136719 C 1855.566406 1449.957031 1822.140625 1425.957031 1822.140625 1390.398438 M 1998.507812 1284.441406 L 1998.507812 1320.351562 L 1806.5 1320.351562 L 1806.5 1284.441406 L 1880.097656 1284.441406 L 1880.097656 1253.863281 L 1925.257812 1253.863281 L 1925.257812 1284.441406 Z M 1998.507812 1284.441406 "/></svg>
+    <div>© 2026 ST UNITAS Inc. All rights reserved.</div>
+  </div>
+</footer>
+
+<a class="float-cta" href="#survey" id="float-cta">30초 만에 응모하기</a>
+
+<script>
+/* =====================================================================
+   설정 — 이 부분만 수정하면 됩니다
+   ===================================================================== */
+
+// 1) 구글폼 연결
+//    구글폼 편집화면 → ⋮ → "미리 채워진 링크 가져오기" 에서 각 질문의 entry 번호를 확인해
+//    아래 QUESTIONS 의 entry 값에 넣어주세요. (entry.0 으로 시작하면 '테스트 모드' — 실제 전송 안 됨)
+const GOOGLE_FORM_ID = '1FAIpQLSe4NnYmKoL8C_R6akS0LS12cozq7oUQB5bqM4mcyTom96GwEg';
+
+// 2) 이벤트 문구
+const EVENT = {
+  badge:  'ON AIR · 12.19 공단기 겨울 설명회',
+  lead:   '30초만 작성해 주시면 현장 즉석 사연 선정 및 3부 막판 럭키드로우에 자동 응모돼요.',
+  period: '※ 럭키드로우 호명 시 자리에 계셔야 당첨돼요!',
+  benefits: [
+    ['2부 라디오', '사연 선정 시 즉석 소개 + 선물'],
+    ['3부 막판', '럭키드로우 자동 응모'],
+    ['꼭 기억!', '호명 시 자리에 계셔야 당첨'],
+  ],
+  doneMessage: '3부 막판 럭키드로우에 자동 응모됐어요.',
+  ticketEvent: '12.19 공단기 겨울 설명회',
+  ticketNote: '3부 막판 추첨! 호명 시 자리에 계셔야 당첨돼요 🎁',
+};
+
+// 3) 설문 문항 (구글폼과 같은 순서)
+//    type: text | nameTail(성함+뒷자리4 → "김공단 / 1234") | line(한 줄 소감 + 삼행시 모드)
+const QUESTIONS = [
+  { id:'nick', entry:'entry.0000000001', type:'text', required:true, maxlength:20,
+    q:'닉네임을 알려주세요', help:'라디오 소개·럭키드로우 호명 때 불러드려요. 실명 대신 부르고 싶은 재미있는 닉네임을 적어주세요!',
+    placeholder:'예) 합격예정자, 공시새내기' },
+  { id:'who',  entry:'entry.0000000002', type:'nameTail', required:true,
+    q:'성함과 휴대폰 뒷자리 4자리', help:'당첨자 본인 확인용이에요 · 화면에 노출되지 않아요.' },
+  { id:'line', entry:'entry.0000000003', type:'line', required:true, maxlength:80,
+    q:'공단기 처음 온 소감이나 오늘 설명회 기대감을 한 줄로 남겨주세요!',
+    help:'솔직한 소감은 물론 "공단기" 삼행시도 좋아요. 재치있는 사연은 2부 라디오에서 즉석 소개 후 선물을 드려요!',
+    placeholder:'예) 처음이라 떨리지만 오늘부터 진짜 시작!' },
+];
+
+// 4) 공단기 알아보기 카드
+const LINKS = [
+  { no:'GUIDE', title:'초시생 가이드', desc:'공무원 시험이 처음이라면 여기서부터. 직렬, 과목, 시험 일정까지 한눈에.',
+    url:'https://gong.conects.com/exam_info/exam_guide', style:'blue', icon:'book' },
+  { no:'STORY', title:'합격 스토리', desc:'공단기 학원에서 먼저 합격한 선배들의 생생한 합격 노하우.',
+    url:'https://acagong.conects.com/gong/academy/promotion/2026/pass_knowhow', style:'feature', icon:'trophy' },
+  { no:'STRATEGY', title:'단기 합격전략', desc:'짧고 굵게 합격하는 법. 과목별 학습 전략을 확인해 보세요.',
+    url:'https://gong.conects.com/exam_info/bbs/lists/exam_info_strategy?biz_code=GONG&category_idx=185', style:'', icon:'bolt' },
+  { no:'LECTURE', title:'강좌 가이드', desc:'어떤 강의부터 들어야 할까? 나에게 맞는 강좌 고르는 법.',
+    url:'https://acagong.conects.com/gong/academy/promotion/2023/choice_lecture', style:'', icon:'play' },
+];
+
+// 5) FAQ
+const FAQ = [
+  ['럭키드로우는 언제, 어떻게 하나요?',
+   '<b>3부 막판</b>에 진행돼요. 응모하신 <b>닉네임으로 호명</b>하니, 호명 시 꼭 자리에 계셔야 당첨돼요!'],
+  ['제 사연이 라디오에 소개될 수 있나요?',
+   '작성 즉시 현장에서 사연을 골라요. 재미있거나 솔직한 소감, "공단기" 삼행시 등 재치있는 사연은 <b>2부 라디오</b>에서 즉석으로 소개하고 선물을 드려요.'],
+  ['공무원 시험, 무엇부터 시작해야 하나요?',
+   '먼저 <b>준비할 직렬</b>을 정하고, 해당 직렬의 시험 과목과 일정을 확인하는 것이 출발점이에요. 자세한 내용은 <a href="https://gong.conects.com/exam_info/exam_guide" target="_blank" rel="noopener">초시생 가이드</a>에서 확인할 수 있어요.'],
+  ['학원과 인강, 어떤 걸 선택해야 할까요?',
+   '생활 패턴과 학습 성향에 따라 달라요. 정해진 시간표와 관리가 필요하다면 학원 현장 강의, 시간 활용이 자유로워야 한다면 인강이 잘 맞아요. <a href="https://acagong.conects.com/gong/academy/promotion/2023/choice_lecture" target="_blank" rel="noopener">강좌 가이드</a>를 참고해 보세요.'],
+  ['합격한 사람들은 어떻게 공부했나요?',
+   '공단기 학원 선배들의 실제 합격 수기를 <a href="https://acagong.conects.com/gong/academy/promotion/2026/pass_knowhow" target="_blank" rel="noopener">합격 스토리</a>에서 만나볼 수 있어요.'],
+];
+
+/* ===================================================================== */
+
+const DMARK_SVG = document.querySelector('.hero .dmark').outerHTML.replace('class="dmark"','class="t-d"');
+const ICONS = {
+  book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z"/><path d="M4 19a2 2 0 0 1 2-2h13"/><path d="M9 7h6"/>',
+  trophy:'<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/>',
+  bolt:'<path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/>',
+  play:'<rect x="3" y="4" width="18" height="14" rx="3"/><path d="M10 8.5v5l4.5-2.5L10 8.5z"/><path d="M8 21h8"/>',
+};
+const svgI = (d,sw=2) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const ARROW = svgI('<path d="M5 12h14M13 6l6 6-6 6"/>',2.6);
+const CHECK = svgI('<path d="M5 12.5l4.5 4.5L19 7.5"/>',3.2);
+const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const $ = s => document.querySelector(s);
+
+/* ---- event copy ---- */
+$('#ev-badge').textContent = EVENT.badge;
+$('#ev-lead').textContent = EVENT.lead;
+$('#ev-period').textContent = EVENT.period;
+$('#ev-benefits').innerHTML = EVENT.benefits.map(([k,v])=>`<div class="benefit"><b>${esc(k)}</b><span>${esc(v)}</span></div>`).join('');
+$('#done-msg').textContent = EVENT.doneMessage;
+
+/* ---- cards / faq ---- */
+$('#cards').innerHTML = LINKS.map(l=>`
+  <a class="card reveal ${l.style}" href="${esc(l.url)}" target="_blank" rel="noopener">
+    <span class="art">${svgI(ICONS[l.icon]||'',2)}</span>
+    <span class="no">${esc(l.no)}</span>
+    <h3>${esc(l.title)}</h3>
+    <p>${esc(l.desc)}</p>
+    <span class="go"><i>${ARROW}</i>바로 보기</span>
+  </a>`).join('');
+$('#faq-list').innerHTML = FAQ.map(([q,a],i)=>`
+  <details ${i===0?'open':''}><summary><span>${esc(q)}</span><i>${svgI('<path d="M6 9l6 6 6-6"/>',2.6)}</i></summary><div class="a">${a}</div></details>`).join('');
+
+/* ---- survey render ---- */
+function renderStep(Q,i){
+  const req = Q.required ? ' <span class="req">*</span>' : '';
+  let f = '';
+  if (Q.type==='nameTail'){
+    f = `<div class="field row2"><div><label for="${Q.id}_n">성함</label><input class="inp" id="${Q.id}_n" name="${Q.id}_n" autocomplete="name" placeholder="김공단" maxlength="20"></div>
+         <div><label for="${Q.id}_t">휴대폰 뒷자리</label><input class="inp" id="${Q.id}_t" name="${Q.id}_t" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="1234"></div></div>`;
+  } else if (Q.type==='line'){
+    f = `<div class="tabs" role="tablist"><button type="button" class="on" data-mode="free">한 줄 소감</button><button type="button" data-mode="sam">"공단기" 삼행시</button></div>
+         <div class="field" data-pane="free"><input class="inp" name="${Q.id}" maxlength="${Q.maxlength||100}" placeholder="${esc(Q.placeholder||'')}"><div class="counter"><span>0</span> / ${Q.maxlength||100}</div></div>
+         <div class="field sam" data-pane="sam" hidden>${['공','단','기'].map((c,k)=>`<div><b>${c}</b><input class="inp" name="${Q.id}_s${k}" maxlength="30" placeholder="${c}…"></div>`).join('')}</div>`;
+  } else if (Q.type==='text'||Q.type==='tel'){
+    f = `<div class="field"><input class="inp" name="${Q.id}" type="${Q.type==='tel'?'tel':'text'}" ${Q.type==='tel'?'inputmode="numeric" autocomplete="tel" maxlength="13"':''} ${Q.autocomplete?`autocomplete="${Q.autocomplete}"`:''} ${Q.maxlength?`maxlength="${Q.maxlength}"`:''} placeholder="${esc(Q.placeholder||'')}"></div>`;
+  } else if (Q.type==='textarea'){
+    f = `<div class="field"><textarea class="inp" name="${Q.id}" placeholder="${esc(Q.placeholder||'')}"></textarea></div>`;
+  } else if (Q.type==='radio'||Q.type==='checkbox'){
+    const multi = Q.type==='checkbox';
+    const opts = Q.options.map(o=>`<label class="opt ${multi?'multi':''}"><input type="${Q.type}" name="${Q.id}" value="${esc(o)}"><span class="box">${CHECK}</span>${esc(o)}</label>`);
+    if (Q.other) opts.push(`<label class="opt ${multi?'multi':''}"><input type="${Q.type}" name="${Q.id}" value="__other__"><span class="box">${CHECK}</span>기타</label>`);
+    f = `<div class="opts ${Q.grid?'grid2':''}">${opts.join('')}</div>`;
+    if (Q.other) f += `<div class="field other-wrap" hidden style="margin-top:12px"><input class="inp" name="${Q.id}__other" placeholder="직접 입력해 주세요"></div>`;
+  } else if (Q.type==='agree'){
+    f = `<dl class="agree">${Q.terms.map(([k,v])=>`<dt>${esc(k)}</dt> <dd>${esc(v)}</dd>`).join('')}<dd style="color:var(--mute)">${esc(Q.note||'')}</dd></dl>
+         <div class="opts"><label class="opt multi"><input type="checkbox" name="${Q.id}" value="${esc(Q.value)}"><span class="box">${CHECK}</span>위 내용을 확인했으며, 동의합니다 (필수)</label></div>`;
+  }
+  return `<div class="step" data-i="${i}"><h3 class="q">${esc(Q.q)}${req}</h3>${Q.help?`<p class="q-help">${esc(Q.help)}</p>`:''}${f}</div>`;
+}
+$('#steps').innerHTML = QUESTIONS.map(renderStep).join('');
+
+const form = $('#form'), steps = [...document.querySelectorAll('.step')];
+let lineMode = 'free';
+form.addEventListener('click', e=>{
+  const b = e.target.closest('.tabs button'); if(!b) return;
+  lineMode = b.dataset.mode;
+  b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+  const st = b.closest('.step');
+  st.querySelectorAll('[data-pane]').forEach(p=>p.hidden = p.dataset.pane!==lineMode);
+  $('#err').textContent='';
+  st.querySelector(`[data-pane="${lineMode}"] input`).focus();
+});
+let cur = 0;
+
+// 기타 input toggle + auto advance on single radio
+form.addEventListener('change', e=>{
+  const t = e.target, Q = QUESTIONS.find(q=>q.id===t.name);
+  if (!Q) return;
+  $('#err').textContent='';
+  if (Q.other){
+    const any = [...form.querySelectorAll(`[name="${Q.id}"][value="__other__"]`)].some(x=>x.checked);
+    const w = steps[cur].querySelector('.other-wrap'); w.hidden = !any; if(any) w.querySelector('input').focus();
+  }
+  if (Q.type==='radio' && t.value!=='__other__') setTimeout(()=>go(1),260);
+});
+// phone formatter
+form.addEventListener('input', e=>{
+  if (/_t$/.test(e.target.name)) e.target.value=e.target.value.replace(/\D/g,'').slice(0,4);
+  if (e.target.name==='line'){ const c=e.target.closest('.field').querySelector('.counter span'); if(c) c.textContent=e.target.value.length; }
+  if (e.target.type==='tel'){
+    let d = e.target.value.replace(/\D/g,'').slice(0,11);
+    e.target.value = d.length<4?d : d.length<8? d.replace(/(\d{3})(\d+)/,'$1-$2') : d.replace(/(\d{3})(\d{3,4})(\d{4})/,'$1-$2-$3');
+  }
+  $('#err').textContent='';
+});
+
+function value(Q){
+  if (Q.type==='nameTail'){
+    const n=form.querySelector(`[name="${Q.id}_n"]`).value.trim(), d=form.querySelector(`[name="${Q.id}_t"]`).value.trim();
+    return (n||d) ? `${n} / ${d}` : '';
+  }
+  if (Q.type==='line'){
+    if (lineMode==='sam'){
+      const v=[0,1,2].map(k=>form.querySelector(`[name="${Q.id}_s${k}"]`).value.trim());
+      return v.some(Boolean) ? `[삼행시] 공: ${v[0]} / 단: ${v[1]} / 기: ${v[2]}` : '';
+    }
+    return form.querySelector(`[name="${Q.id}"]`).value.trim();
+  }
+  if (Q.type==='radio'||Q.type==='checkbox'||Q.type==='agree'){
+    const vals = [...form.querySelectorAll(`[name="${Q.id}"]:checked`)].map(x=>x.value);
+    return vals.map(v=> v==='__other__' ? (form.querySelector(`[name="${Q.id}__other"]`).value.trim()) : v).filter(Boolean)
+           .concat(vals.includes('__other__') && !form.querySelector(`[name="${Q.id}__other"]`).value.trim() ? ['__empty_other__'] : []);
+  }
+  return form.querySelector(`[name="${Q.id}"]`).value.trim();
+}
+function validate(Q){
+  if (Q.type==='nameTail'){
+    const n=form.querySelector(`[name="${Q.id}_n"]`).value.trim(), d=form.querySelector(`[name="${Q.id}_t"]`).value.trim();
+    if (n.length<2) return '성함을 정확히 입력해 주세요.';
+    if (!/^\d{4}$/.test(d)) return '휴대폰 뒷자리 숫자 4자리를 입력해 주세요.';
+    return '';
+  }
+  if (Q.type==='line' && lineMode==='sam'){
+    const v=[0,1,2].map(k=>form.querySelector(`[name="${Q.id}_s${k}"]`).value.trim());
+    return v.every(Boolean) ? '' : '공·단·기 세 줄을 모두 채워주세요!';
+  }
+  const v = value(Q);
+  if (Array.isArray(v) && v.includes('__empty_other__')) return '기타 내용을 입력해 주세요.';
+  if (Q.required && (!v || (Array.isArray(v)&&!v.length)))
+    return Q.type==='agree' ? '이벤트 참여를 위해 동의가 필요해요.' : (Q.type==='radio'||Q.type==='checkbox') ? '하나 이상 선택해 주세요.' : '내용을 입력해 주세요.';
+  if (Q.type==='tel' && v && !/^01[016789]-?\d{3,4}-?\d{4}$/.test(v)) return '휴대폰 번호를 정확히 입력해 주세요.';
+  if (Q.id==='nick' && v && v.length<2) return '닉네임을 두 글자 이상 입력해 주세요.';
+  return '';
+}
+
+function show(i,dir=1){
+  steps.forEach(s=>s.classList.remove('active','back'));
+  const s = steps[i]; s.classList.add('active'); if(dir<0) s.classList.add('back');
+  cur = i;
+  $('#count').innerHTML = `${i+1} <em>/ ${steps.length}</em>`;
+  $('#bar').style.width = `${(i/steps.length)*100}%`;
+  $('#prev').hidden = i===0;
+  $('#next').innerHTML = i===steps.length-1 ? '응모 완료하기 🎁' : '다음';
+  $('#err').textContent='';
+  const first = s.querySelector('[data-pane]:not([hidden]) input.inp, .row2 input, input.inp:not([data-pane] *), textarea');
+  if (first && started) setTimeout(()=>first.focus({preventScroll:true}),60);
+}
+function go(d){
+  if (d>0){
+    const e = validate(QUESTIONS[cur]); if (e){ $('#err').textContent=e; return; }
+    if (cur===steps.length-1) return submit();
+  }
+  const n = cur+d; if (n<0||n>=steps.length) return;
+  show(n,d);
+}
+form.addEventListener('submit', e=>{ e.preventDefault(); go(1); });
+$('#prev').addEventListener('click', ()=>go(-1));
+form.addEventListener('keydown', e=>{ if(e.key==='Enter' && e.target.tagName==='TEXTAREA' && !e.shiftKey){ e.preventDefault(); go(1);} });
+
+async function submit(){
+  const btn = $('#next'); btn.disabled = true; btn.textContent = '제출 중…';
+  const body = new URLSearchParams();
+  QUESTIONS.forEach(Q=>{
+    const v = value(Q);
+    (Array.isArray(v)?v:[v]).forEach(x=>{ if(x) body.append(Q.entry,x); });
+  });
+  const test = QUESTIONS.some(Q=>/^entry\.0/.test(Q.entry));
+  try{
+    if (test){
+      console.warn('[테스트 모드] entry 번호가 설정되지 않아 실제로 전송하지 않았습니다.', Object.fromEntries(body));
+      await new Promise(r=>setTimeout(r,600));
+    } else {
+      await fetch(`https://docs.google.com/forms/d/e/${GOOGLE_FORM_ID}/formResponse`, {method:'POST', mode:'no-cors', body});
+    }
+    const nick = value(QUESTIONS[0]);
+    $('#ticket').innerHTML = `${DMARK_SVG}<div class="t-top"><div class="t-label">LUCKY DRAW 응모권</div><div class="t-nick">${esc(nick)}</div><div class="t-ev">${esc(EVENT.ticketEvent)}</div></div><div class="t-bot">${esc(EVENT.ticketNote)}</div>`;
+    try{ localStorage.setItem('gong_presurvey_done','1'); }catch(_){}
+    $('#bar').style.width='100%';
+    setTimeout(()=>{ form.style.display='none'; $('#done').classList.add('show'); },250);
+  }catch(err){
+    $('#err').textContent='전송 중 문제가 생겼어요. 네트워크를 확인하고 다시 시도해 주세요.';
+    btn.disabled=false; btn.textContent='다시 제출하기';
+  }
+}
+
+let started=false;
+show(0); started=true;
+
+/* ---- ui niceties ---- */
+const hdr=$('#top'), fc=$('#float-cta'), survey=$('#survey');
+const onScroll=()=>{ hdr.classList.toggle('scrolled', scrollY>8); };
+addEventListener('scroll',onScroll,{passive:true}); onScroll();
+addEventListener('scroll',()=>{ const r=survey.getBoundingClientRect(); const inView = r.top<innerHeight && r.bottom>0; fc.classList.toggle('show', !inView && scrollY>400 && !$('#done').classList.contains('show')); },{passive:true});
+const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
